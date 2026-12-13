@@ -14,8 +14,9 @@ date start : 18 October 2026
 88
 
 
-30.3
+30.3 Dynamic Programming Question 2 
 ---------------------------------------
+93
 
 
 30.4
