@@ -22,9 +22,16 @@ date start : 31 October 2026
 
 
 
-31.6
+31.6 Language Models Question
 ---------------------------------------
-
+classification
+clustering
+input correction
+sentiment analysis
+information retrieval
+question answering
+machine translation
+speech recognition
 
 
 31.7
