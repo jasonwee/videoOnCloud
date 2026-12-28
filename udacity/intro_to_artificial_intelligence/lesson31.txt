@@ -39,7 +39,7 @@ speech recognition
 
 
 
-31.8
+31.8 Bigram Model Samples
 ---------------------------------------
 
 
